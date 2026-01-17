@@ -1,0 +1,4 @@
+[submodule "engineering-handbook"]
+	path = engineering-handbook
+	url = git@github.com:rmarescu/engineering-handbook.git
+	branch = main
