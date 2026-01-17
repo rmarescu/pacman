@@ -1,0 +1,1 @@
+"""Console Pacman MVP package."""
